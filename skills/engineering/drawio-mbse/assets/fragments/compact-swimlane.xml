@@ -1,0 +1,4 @@
+<mxCell id="{{id}}" value="{{label}}" style="swimlane;startSize={{startSize}};rounded=0;collapsible=0;whiteSpace=wrap;html=1;container=1;fillOpacity=20;fillColor={{fillColor}};strokeColor={{strokeColor}};strokeWidth=1;fontSize=13;fontStyle=1;fontColor={{fontColor}};pointerEvents=0;" vertex="1" parent="{{parent}}">
+  <mxGeometry x="{{x}}" y="{{y}}" width="{{width}}" height="{{height}}" as="geometry"/>
+</mxCell>
+

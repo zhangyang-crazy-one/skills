@@ -1,0 +1,3 @@
+<mxCell id="{{id}}" value="&lt;b&gt;{{name}}&lt;/b&gt;&lt;br&gt;&lt;font size=&quot;1&quot;&gt;{{detail}}&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor={{fillColor}};strokeColor={{strokeColor}};strokeWidth=1;fontSize=12;fontStyle=1;fontColor={{fontColor}};align=center;" vertex="1" parent="{{parent}}">
+  <mxGeometry x="{{x}}" y="{{y}}" width="{{width}}" height="{{height}}" as="geometry"/>
+</mxCell>

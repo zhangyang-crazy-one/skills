@@ -1,0 +1,27 @@
+{
+  "grid": {
+    "step": 10,
+    "maxOffGridItems": 0
+  },
+  "spacing": {
+    "sameRowGapMin": 40,
+    "sameRowGapMax": 260,
+    "tierGapMin": 80,
+    "tierGapMax": 220,
+    "containerInnerMargin": 20,
+    "swimlaneHeaderMargin": 12,
+    "maxCrossLayerCenterDelta": 80
+  },
+  "notes": {
+    "paragraphSpacingLeft": 20,
+    "simpleNoteMaxChars": 12
+  },
+  "style": {
+    "maxSemanticColors": 7,
+    "maxFontSizes": 5
+  },
+  "export": {
+    "minPngWidth": 1200,
+    "minPngHeight": 800
+  }
+}

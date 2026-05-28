@@ -1,0 +1,237 @@
+{
+  "engineering_formal": {
+    "description": "Default formal MBSE report style: compact, grid-based, restrained, traceable.",
+    "defaultPagePreset": "a4_landscape",
+    "density": "balanced",
+    "palette": "arcadia_light_semantic",
+    "primaryReadingDirection": "left_to_right",
+    "rails": {
+      "title": true,
+      "content": true,
+      "routingGutters": ["left", "right", "between_groups"],
+      "noteRail": "bottom",
+      "legendRail": "right"
+    },
+    "capacity": {
+      "maxNodes": 20,
+      "maxEdges": 18,
+      "maxSwimlanes": 4,
+      "maxCrossLayerEdges": 6,
+      "maxInlineEdgeLabelsPerCorridor": 2
+    },
+    "aesthetics": {
+      "maxSemanticColors": 7,
+      "maxFontSizes": 5,
+      "maxRouteToDirectRatio": 2.0,
+      "maxRouteLaneSegments": 5,
+      "maxCenterNoteCrossings": 0,
+      "maxInlineEdgeLabelChars": 6,
+      "minMainAreaFill": 0.22,
+      "maxMainAreaFill": 0.72,
+      "maxWhitespaceCenterOffsetRatio": 0.22,
+      "maxSparseSwimlaneEmptyRatio": 0.78
+    }
+  },
+  "compact_classification": {
+    "description": "Compact type/function/capability classification views with close columns and side/bottom notes.",
+    "defaultPagePreset": "report_inline_800",
+    "density": "compact",
+    "palette": "arcadia_light_semantic",
+    "primaryReadingDirection": "top_to_bottom",
+    "rails": {
+      "title": true,
+      "content": true,
+      "routingGutters": ["between_groups"],
+      "noteRail": "right",
+      "legendRail": "bottom"
+    },
+    "capacity": {
+      "maxNodes": 18,
+      "maxEdges": 14,
+      "maxSwimlanes": 0,
+      "maxCrossLayerEdges": 0,
+      "maxInlineEdgeLabelsPerCorridor": 1
+    },
+    "aesthetics": {
+      "maxSemanticColors": 5,
+      "maxFontSizes": 5,
+      "maxRouteToDirectRatio": 1.8,
+      "maxRouteLaneSegments": 4,
+      "maxCenterNoteCrossings": 0,
+      "maxInlineEdgeLabelChars": 6,
+      "minMainAreaFill": 0.18,
+      "maxMainAreaFill": 0.68,
+      "maxWhitespaceCenterOffsetRatio": 0.18,
+      "maxSparseSwimlaneEmptyRatio": 0.8
+    }
+  },
+  "layered_architecture": {
+    "description": "Layered LA/PA diagrams with stable semantic columns and vertical cross-layer flows.",
+    "defaultPagePreset": "a4_landscape",
+    "density": "balanced",
+    "palette": "arcadia_light_semantic",
+    "primaryReadingDirection": "top_to_bottom",
+    "rails": {
+      "title": true,
+      "content": true,
+      "routingGutters": ["left", "right", "between_lanes"],
+      "noteRail": "bottom",
+      "legendRail": "bottom"
+    },
+    "capacity": {
+      "maxNodes": 22,
+      "maxEdges": 20,
+      "maxSwimlanes": 4,
+      "maxCrossLayerEdges": 8,
+      "maxInlineEdgeLabelsPerCorridor": 2
+    },
+    "aesthetics": {
+      "maxSemanticColors": 7,
+      "maxFontSizes": 5,
+      "maxRouteToDirectRatio": 1.8,
+      "maxRouteLaneSegments": 5,
+      "maxCenterNoteCrossings": 0,
+      "maxInlineEdgeLabelChars": 6,
+      "minMainAreaFill": 0.25,
+      "maxMainAreaFill": 0.74,
+      "maxWhitespaceCenterOffsetRatio": 0.2,
+      "maxSparseSwimlaneEmptyRatio": 0.72
+    }
+  },
+  "sequence_swimlane": {
+    "description": "Formal sequence/swimlane pages with compact lanes, scarce inline labels, and bottom note rail.",
+    "defaultPagePreset": "a4_landscape",
+    "density": "balanced",
+    "palette": "arcadia_light_semantic",
+    "primaryReadingDirection": "left_to_right",
+    "rails": {
+      "title": true,
+      "content": true,
+      "routingGutters": ["between_lanes"],
+      "noteRail": "bottom",
+      "legendRail": "bottom"
+    },
+    "capacity": {
+      "maxNodes": 18,
+      "maxEdges": 18,
+      "maxSwimlanes": 5,
+      "maxCrossLayerEdges": 0,
+      "maxInlineEdgeLabelsPerCorridor": 1
+    },
+    "aesthetics": {
+      "maxSemanticColors": 6,
+      "maxFontSizes": 5,
+      "maxRouteToDirectRatio": 2.0,
+      "maxRouteLaneSegments": 4,
+      "maxCenterNoteCrossings": 0,
+      "maxInlineEdgeLabelChars": 5,
+      "minMainAreaFill": 0.24,
+      "maxMainAreaFill": 0.7,
+      "maxWhitespaceCenterOffsetRatio": 0.2,
+      "maxSparseSwimlaneEmptyRatio": 0.74
+    }
+  },
+  "deployment_topology": {
+    "description": "PA/deployment topology views with clear zones, restrained colors, and side legends.",
+    "defaultPagePreset": "a4_landscape",
+    "density": "balanced",
+    "palette": "arcadia_light_semantic",
+    "primaryReadingDirection": "left_to_right",
+    "rails": {
+      "title": true,
+      "content": true,
+      "routingGutters": ["left", "right", "between_zones"],
+      "noteRail": "right",
+      "legendRail": "right"
+    },
+    "capacity": {
+      "maxNodes": 20,
+      "maxEdges": 18,
+      "maxSwimlanes": 4,
+      "maxCrossLayerEdges": 6,
+      "maxInlineEdgeLabelsPerCorridor": 2
+    },
+    "aesthetics": {
+      "maxSemanticColors": 7,
+      "maxFontSizes": 5,
+      "maxRouteToDirectRatio": 2.0,
+      "maxRouteLaneSegments": 5,
+      "maxCenterNoteCrossings": 0,
+      "maxInlineEdgeLabelChars": 6,
+      "minMainAreaFill": 0.22,
+      "maxMainAreaFill": 0.72,
+      "maxWhitespaceCenterOffsetRatio": 0.22,
+      "maxSparseSwimlaneEmptyRatio": 0.78
+    }
+  },
+  "dodaf_operational": {
+    "description": "DoDAF operational view-product diagrams: large node/edge capacity, multi-actor swimlanes, C2/recon/fire/logistics multi-corridor routing.",
+    "defaultPagePreset": "a4_landscape",
+    "density": "balanced",
+    "palette": "arcadia_light_semantic",
+    "primaryReadingDirection": "left_to_right",
+    "rails": {
+      "title": true,
+      "content": true,
+      "routingGutters": ["left", "right", "between_lanes", "between_groups"],
+      "noteRail": "bottom",
+      "legendRail": "right"
+    },
+    "capacity": {
+      "maxNodes": 45,
+      "maxEdges": 40,
+      "maxSwimlanes": 10,
+      "maxCrossLayerEdges": 15,
+      "maxInlineEdgeLabelsPerCorridor": 2
+    },
+    "aesthetics": {
+      "maxSemanticColors": 10,
+      "maxFontSizes": 5,
+      "maxRouteToDirectRatio": 2.5,
+      "maxRouteLaneSegments": 8,
+      "maxCenterNoteCrossings": 0,
+      "maxInlineEdgeLabelChars": 8,
+      "minMainAreaFill": 0.2,
+      "maxMainAreaFill": 0.78,
+      "maxWhitespaceCenterOffsetRatio": 0.25,
+      "maxSparseSwimlaneEmptyRatio": 0.75,
+      "maxCrossingsPerPage": 15,
+      "maxCrossingsPerEdge": 5
+    }
+  },
+  "dodaf_ov1_freeform": {
+    "description": "DoDAF OV-1 High-Level Operational Concept Graphic: freeform bubble-and-arrow layout, no grid enforcement, pictorial/zone style.",
+    "defaultPagePreset": "a4_landscape",
+    "density": "balanced",
+    "palette": "arcadia_light_semantic",
+    "primaryReadingDirection": "freeform",
+    "rails": {
+      "title": true,
+      "content": false,
+      "routingGutters": [],
+      "noteRail": "bottom",
+      "legendRail": "bottom"
+    },
+    "capacity": {
+      "maxNodes": 30,
+      "maxEdges": 25,
+      "maxSwimlanes": 0,
+      "maxCrossLayerEdges": 0,
+      "maxInlineEdgeLabelsPerCorridor": 3
+    },
+    "aesthetics": {
+      "maxSemanticColors": 10,
+      "maxFontSizes": 5,
+      "maxRouteToDirectRatio": 4.0,
+      "maxRouteLaneSegments": 10,
+      "maxCenterNoteCrossings": 0,
+      "maxInlineEdgeLabelChars": 10,
+      "minMainAreaFill": 0.15,
+      "maxMainAreaFill": 0.85,
+      "maxWhitespaceCenterOffsetRatio": 0.35,
+      "maxSparseSwimlaneEmptyRatio": 0.85,
+      "maxOffGridItems": -1
+    }
+  }
+}
+

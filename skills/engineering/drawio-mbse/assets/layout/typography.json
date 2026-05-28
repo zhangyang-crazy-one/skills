@@ -1,0 +1,37 @@
+{
+  "fontFamilies": ["Arial", "Microsoft YaHei", "Noto Sans CJK SC", "sans-serif"],
+  "sizes": {
+    "diagramTitle": 16,
+    "containerHeader": 13,
+    "nodeTitle": 12,
+    "nodeDetail": 10,
+    "edgeLabel": 10,
+    "legend": 10
+  },
+  "lineHeightRatio": 1.25,
+  "padding": {
+    "nodeX": 18,
+    "nodeY": 12,
+    "noteX": 14,
+    "noteY": 10
+  },
+  "textWidthFactors": {
+    "cjk": 1.0,
+    "ascii": 0.58,
+    "space": 0.35,
+    "punctuation": 0.5
+  },
+  "minimums": {
+    "nodeWidth": 96,
+    "nodeHeight": 44,
+    "noteWidth": 130,
+    "noteHeight": 48,
+    "readableFontSize": 10
+  },
+  "maximums": {
+    "nodeWidth": 190,
+    "noteWidth": 240,
+    "inlineEdgeCjk": 6,
+    "inlineEdgeEstimatedWidth": 90
+  }
+}

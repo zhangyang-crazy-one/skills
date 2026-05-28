@@ -1,0 +1,26 @@
+{
+  "singlePage": {
+    "maxNodes": 24,
+    "maxEdges": 24,
+    "maxSwimlanes": 5,
+    "maxCrossLayerEdges": 8
+  },
+  "density": {
+    "minNodeGapX": 28,
+    "minNodeGapY": 28,
+    "routingGutter": 36,
+    "minMainAreaFill": 0.22,
+    "maxMainAreaFill": 0.72,
+    "maxClassificationColumnGap": 180,
+    "minSwimlaneVerticalFill": 0.18,
+    "minSwimlaneHorizontalFill": 0.45,
+    "maxSparseSwimlaneHeight": 620,
+    "maxSparseSwimlaneWidth": 760
+  },
+  "decomposition": {
+    "forceSplitWhenOverCapacity": true,
+    "preferExternalLabels": true,
+    "forbidFontShrinkBelowReadable": true,
+    "forbidCanvasExpansionWithoutPreset": true
+  }
+}

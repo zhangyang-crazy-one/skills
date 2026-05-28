@@ -1,0 +1,8 @@
+<mxCell id="{{id}}" value="{{label}}" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;jumpStyle=arc;jumpSize=6;labelBackgroundColor=#ffffff;fontSize=10;" edge="1" source="{{source}}" target="{{target}}" parent="1">
+  <mxGeometry relative="1" as="geometry">
+    <Array as="points">
+      <mxPoint x="{{gutterX1}}" y="{{gutterY1}}"/>
+      <mxPoint x="{{gutterX2}}" y="{{gutterY2}}"/>
+    </Array>
+  </mxGeometry>
+</mxCell>

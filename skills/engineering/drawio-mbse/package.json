@@ -1,0 +1,9 @@
+{
+	"private": true,
+	"type": "module",
+	"dependencies": {
+		"@crazyhappyone/auto-graph": "^0.0.5",
+		"@maxgraph/core": "^0.17.0",
+		"elkjs": "^0.10.0"
+	}
+}

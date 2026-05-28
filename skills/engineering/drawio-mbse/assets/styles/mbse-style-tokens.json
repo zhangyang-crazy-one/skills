@@ -1,0 +1,51 @@
+{
+  "version": "2026-05-20",
+  "page": {
+    "defaultWidth": 800,
+    "defaultHeight": 650,
+    "margin": 40,
+    "gridSize": 10,
+    "maxEdgesBeforeSplit": 24,
+    "maxSwimlanesBeforeSplit": 4,
+    "maxCrossLayerEdgesBeforeSplit": 8
+  },
+  "spacing": {
+    "peerHorizontalGap": 50,
+    "rowVerticalGap": 100,
+    "containerPadding": 30,
+    "routingGutter": 36,
+    "swimlaneHeaderPadding": 8
+  },
+  "sizes": {
+    "component": { "width": 170, "height": 50 },
+    "wideComponent": { "width": 220, "height": 56 },
+    "actor": { "width": 100, "height": 90 },
+    "note": { "width": 220, "height": 90 },
+    "decision": { "width": 140, "height": 80 },
+    "database": { "width": 160, "height": 70 },
+    "swimlaneStartSize": 32
+  },
+  "fonts": {
+    "title": 16,
+    "containerHeader": 13,
+    "nodeName": 12,
+    "nodeDetail": 10,
+    "edgeLabel": 10,
+    "fontFamily": "Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif"
+  },
+  "colors": {
+    "classification": { "fill": "#DAE8FC", "stroke": "#6c8ebf", "font": "#1e40af" },
+    "connection": { "fill": "#D5E8D4", "stroke": "#82b366", "font": "#047857" },
+    "flow": { "fill": "#FFF2CC", "stroke": "#d6b656", "font": "#854d0e" },
+    "physical": { "fill": "#F5F5F5", "stroke": "#666666", "font": "#333333" },
+    "alert": { "fill": "#F8CECC", "stroke": "#b85450", "font": "#991b1b" },
+    "external": { "fill": "#F5F5F5", "stroke": "#666666", "font": "#333333" },
+    "labelBackground": "#ffffff"
+  },
+  "edges": {
+    "main": "edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;endFill=1;strokeWidth=2;jumpStyle=arc;jumpSize=6;labelBackgroundColor=#ffffff;fontSize=10;",
+    "internal": "edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=blockThin;endFill=1;strokeWidth=1;jumpStyle=arc;jumpSize=6;labelBackgroundColor=#ffffff;fontSize=10;",
+    "async": "edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;endArrow=open;endFill=0;strokeWidth=2;jumpStyle=arc;jumpSize=6;labelBackgroundColor=#ffffff;fontSize=10;",
+    "dependency": "edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;endArrow=open;endFill=0;strokeWidth=1;jumpStyle=arc;jumpSize=6;labelBackgroundColor=#ffffff;fontSize=9;"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": "2026-05-20",
+  "inlineEdgeLabel": {
+    "maxCjkChars": 6,
+    "maxLatinChars": 18,
+    "maxEstimatedWidth": 90,
+    "requiredStyle": "labelBackgroundColor=#ffffff;fontSize=10;",
+    "externalizeWhenLong": true
+  },
+  "textWidthEstimate": {
+    "cjkMultiplier": 1.0,
+    "latinMultiplier": 0.58,
+    "spaceMultiplier": 0.35,
+    "bboxPadding": 6
+  },
+  "nodeText": {
+    "lineHeightMultiplier": 1.25,
+    "minHorizontalPadding": 10,
+    "minVerticalPadding": 8,
+    "preferExplicitBreaks": true
+  },
+  "svgReview": {
+    "textPathClearance": 4,
+    "textNodeClearance": 2,
+    "textTextClearance": 2,
+    "denseLabelClusterMaxLabels": 3,
+    "denseLabelClusterRadius": 80
+  }
+}
